@@ -20,3 +20,23 @@ Create a new database in SQL Server local db, named BookStoreDB. Create a table 
     `[Genre]       VARCHAR (50)  NULL,`
     `PRIMARY KEY CLUSTERED ([Id] ASC)`
 `);`
+
+Create the Project
+Let’s start with creating a project in Visual studio. Add an MVC 6 project, named Swinkaran.Nhbnt.Web. Throughout this tutorial we will add new libraries and files. Following screenshot shows the files those will be added to the project, later in this tutorial we will talk about each of these file.
+
+Installing NHibernate 
+NHibernate can be installed using the NuGet package. There are different ways to install NuGet .Net framework. I will show two most common practices for installing Nhibernare via NuGet. 
+NuGet package manager 
+Go to NuGet package manager and install as shown below,
+
+Package manager console 
+Go to the package manager console and type the following 
+PM> install-package NHibernate
+
+To read more about the NuGet package and installation got to NuGet documentation https://docs.microsoft.com/en-us/nuget/guides/install-nuget 
+Other than above method using NuGet package, developers can also be downloaded the NHibernate libraries from the http://nhibernate.info/. 
+That’s it. We are now don e with including the NHibernate into our MVC6 project. 
+Creating the NHibernate configuration file 
+Now, we have created the database and tables, Installed the necesary librarries to work on NHibernate. Lets wire up the .Net application to the database, so that the application can connect to the database. I am using the NHibernate configuration file to achieve this. This configuration file contains the information required to connect the application to the database. 
+Create a XML or config file under the Models folder, named hibernate.cfg.xml 
+
